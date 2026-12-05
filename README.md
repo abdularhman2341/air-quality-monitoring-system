@@ -4,9 +4,19 @@ An IoT prototype that detects possible liquefied petroleum gas (LPG) leaks in re
 
 **Holberton Portfolio Project — SAU-0226-Team 15**
 
-> **Current status: Stage 4 — MVP Development** (11 October – 21 November 2026). Deployed, with two real devices and one simulator running end to end.
+> **Current status: Stage 5 — Project Closure** (22 November – 5 December 2026). Deployed, with two real devices and one simulator running end to end.
 
-**Live app:** <https://air-quality-monitoring-system-production-534c.up.railway.app> · Health check: [`/api/v1/health`](https://air-quality-monitoring-system-production-534c.up.railway.app/api/v1/health)
+**Live app:** <https://air-quality-monitoring-system-production-534c.up.railway.app> · **Landing page:** <https://air-quality-monitoring-system-production-534c.up.railway.app/landing/> · Health check: [`/api/v1/health`](https://air-quality-monitoring-system-production-534c.up.railway.app/api/v1/health)
+
+## Demo and Presentation
+
+| | |
+| --- | --- |
+| Demo video (Google Drive) | [Watch](https://drive.google.com/file/d/1cFycA9qX1uMmGzBwjAxMhkRvjumrpcjT/view?usp=sharing) |
+| Demo video (MP4, Arabic) | [docs/demo/gas-monitor-demo-ar.mp4](docs/demo/gas-monitor-demo-ar.mp4) |
+| Demo video (MP4, English) | [docs/demo/gas-monitor-demo-en.mp4](docs/demo/gas-monitor-demo-en.mp4) |
+| Presentation slides (PDF) | [docs/stage-5-slides.pdf](docs/stage-5-slides.pdf) |
+| Final report | [Stage 5: Project Closure](docs/stage-5-report.md) |
 
 ## Overview
 
@@ -230,6 +240,7 @@ Other folders: `frontend/` (React app), `firmware/gas_monitor/` (ESP32 sketch), 
 | 3 | [Technical Documentation Report](docs/stage-3-report.md) |
 | | [1. User Stories and Mockups](docs/stage-3-report.md#1-user-stories-and-mockups) · [2. System Architecture](docs/stage-3-report.md#2-system-architecture) · [3. Components, Classes, and Database Design](docs/stage-3-report.md#3-components-classes-and-database-design) · [4. Sequence Diagrams](docs/stage-3-report.md#4-sequence-diagrams) · [5. API Specifications](docs/stage-3-report.md#5-api-specifications) · [6. SCM and QA Plans](docs/stage-3-report.md#6-scm-and-qa-plans) · [7. Technical Justifications](docs/stage-3-report.md#7-technical-justifications) |
 | 4 | [MVP Development and Execution Report](docs/stage-4-report.md) (sprint plan, reviews, retrospectives, bugs, test results) · [Trello board](https://trello.com/b/JhIu8WfB/gas-monitor-stage-4) · [OpenAPI specification](backend/docs/openapi.yaml) · [Firmware](firmware/README.md) |
+| 5 | [Project Closure Report](docs/stage-5-report.md) (results, lessons learned, team retrospective) · [Slides (PDF)](docs/stage-5-slides.pdf) · [Demo video](docs/demo/gas-monitor-demo-ar.mp4) · [Landing page](https://air-quality-monitoring-system-production-534c.up.railway.app/landing/) |
 
 ## Project Timeline (2026)
 
